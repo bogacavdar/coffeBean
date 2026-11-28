@@ -1,5 +1,27 @@
 # CoffeBean – Güncelleme Notları
 
+## Godot 0.33 – 28 Kasım 2026 (oyunun tamamı Godot'da: 82 tarif, 5 dükkan)
+Web sürümündeki her şey birinci şahıs 3B olarak taşındı (yalnız çift grup bekliyor). İlk kez Android deneme APK'sı da var.
+- **Satış ve para:** kahve satılıyor; fiyat, bahşiş, itibar, XP ve müşteri yorumları geliyor. Fiyatı değiştirince müşterinin tepkisi değişiyor.
+- **Gün sonu dizüstüde:** Kira → Hesap → Gazete → Tedarik → Dükkan → Fiyatlar. Pazar kira günü; para yetmezse kredi ve kira kredisi var, vade geçince iflas.
+- **Stok ve tedarik:** çekirdek, süt (buzdolabı yoksa 2 günde bozulur), özel malzemeler, bardaklar ve ekstralar biter; dizüstüden alınır, hemen stoka girer.
+- **Piyasa:** borsa endeksi, gazete haberleri, 4 mevsim ve hava (yağmurlu, sıcak, kalabalık cumartesi).
+- **İlerleme:** sattıkça yeni tarifler açılıyor ve duvardaki menü tahtasına yazılıyor (iki sütun); 3 rütbe, günlük görev ve servis serisi (bahşiş çarpanı).
+- **Yıldız Teyze:** yeni oyunda ilk günü yanında geçiriyor; ilk kapanışı, her yeni durumu ve her yeni adımı bir kez anlatıyor.
+- **5 dükkan:** Köşe büfesi'nden Kahve evi & kavurmahane'ye; her biri ayrı görünüşte, taşınınca daha çok müşteri ve daha yüksek kira.
+- **Ekipman ve dekor:** 16 ekipman (bölgeleri genişleten kademeler, otomatik öğütücü/temper, otomatik süt, buzdolabı, Türk kahvesi ve filtre makinesi) ve 30 dekor; alınanlar dükkânda beliriyor, sabır/bahşiş/itibara etki ediyor.
+- **Müşteriler:** 5 tip + eleştirmen, turist, fenomen ve yarışma jürisi; sadık müşteri, yoğun saat, ekstra shot ve paket servis siparişleri. Bazıları kahvesini masada oturup içiyor; kalkınca kirli fincanı toplamak gerekiyor.
+- **Yardımcı barista:** 2★'dan sonra tezgâhın öbür ucunda sütsüz siparişleri yapıyor.
+- **82 tarifin hepsi:** espresso ve süt hattına ek olarak sıcak su musluğu, süsleme minderi (şurup, krema, sos, kakao), cezve ocağı (kumda kahve, dallah dahil), demleme tezgâhı (French press, V60, Chemex, Kalita, AeroPress, moka, phin, sifon…) ve soğuk bar (buz, blender, shaker, soğuk demleme, nitro).
+- **İçecek görünüşleri:** her tarif kendi renginde ve süslemesiyle görünüyor; fincanların içi artık yukarıdan görülüyor. Kahve Defteri'nde 82 tariflik "Tarif görselleri" galerisi.
+- **Kahve Defteri:** 10 başarım ve ipuçları.
+- **Ses:** müzik, her adımın sesi; Ayarlar'da müzik/efekt seviyesi ve sessiz.
+- **Usta görünümü:** rütbe yükseldikçe renkli bölgeler soluklaşıyor; Kıdemli'de espresso saniyesi gizli. Ayarlar'da "Renkli bölgeleri hep tam göster".
+- **Telefon (deneme):** Android APK; sol çubukla yürü, kaydırarak bak, E düğmesi, ☰ menü. Telefonda grafik Düşük başlıyor; titreşim var. Ayarlar'da "Dokunmatik düğmeler" (dokunmatik ekranlı bilgisayarda da açılabilir).
+- **Görsel:** gerçek kollar ve eller, müşteri tipine uyan kişiler, oturma animasyonu.
+- **Hile modu ve akış testleri:** F1 paneli; 24 akış testi (A1–A27).
+- **Düzeltme:** sağ üstteki rütbe/XP satırı uzayınca sol üstteki yardım satırının üstüne biniyordu; iki satıra bölündü.
+
 ## Godot 0.3 – 27 Kasım 2026 (birinci şahıs sürüm: ana menü, kayıt, gün döngüsü)
 Web sürümü v0.47'de donduruldu; oyun artık Godot'da, birinci şahıs 3B olarak yeniden kuruluyor (Windows indirmesi).
 - **Ana menü:** arkada boş dükkan; Devam (en son kayıt, yuva/gün/para bilgisiyle), Yeni oyun, Yükle, Ayarlar, Çıkış. Sol altta sürüm ve tarif sayısı.
