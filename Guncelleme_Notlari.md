@@ -1,5 +1,11 @@
 # CoffeBean – Güncelleme Notları
 
+## Godot 0.34 – 1 Ocak 2027 (kurulum ve kendiliğinden güncelleme)
+- **Kurulum:** oyun artık kurulum dosyasıyla (`CoffeBean_Kurulum.exe`) kuruluyor; masaüstüne ve Başlat menüsüne kahve çekirdeği ikonlu kısayol geliyor, Windows'un Uygulamalar listesinden kaldırılabiliyor. Yönetici izni istemiyor.
+- **Kendiliğinden güncelleme:** oyun açılırken yeni sürüm var mı bakıyor; varsa indirip kuruyor ve yeni haliyle kendiliğinden açılıyor. İnternet yoksa normal açılıyor. Kayıtlar ve ayarlar korunuyor.
+- **Tam ekran:** oyun tam ekran açılıyor; Ayarlar'dan kapatılırsa seçim saklanıyor.
+- **İkon:** `CoffeBean.exe` dosyasının kendisi de kahve çekirdeği ikonlu.
+
 ## Godot 0.33 – 28 Kasım 2026 (oyunun tamamı Godot'da: 82 tarif, 5 dükkan)
 Web sürümündeki her şey birinci şahıs 3B olarak taşındı (yalnız çift grup bekliyor). İlk kez Android deneme APK'sı da var.
 - **Satış ve para:** kahve satılıyor; fiyat, bahşiş, itibar, XP ve müşteri yorumları geliyor. Fiyatı değiştirince müşterinin tepkisi değişiyor.
