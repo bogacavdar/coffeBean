@@ -6,7 +6,7 @@ const KALITE := ["Düşük", "Orta", "Yüksek"]
 const DOKUN := ["Otomatik", "Açık", "Kapalı"]
 
 var fare := 1.0               ## fare hassasiyeti 0,5–2,0
-var tam_ekran := false
+var tam_ekran := true         ## oyun tam ekran açılır; kapatılırsa seçim saklanır
 var kalite := 2               ## 0 düşük, 1 orta, 2 yüksek
 var hile_acilmis := false     ## "cheat" bir kez yazıldı mı (Ayarlar'da anahtar görünür)
 var hile_acik := false        ## hile modu (T9)
@@ -25,7 +25,7 @@ func _ready() -> void:
 		kalite = 0                       # telefonda ilk açılış Düşük (Faz 7)
 	if c.load(YOL) == OK:
 		fare = clampf(c.get_value("oyun", "fare", 1.0), 0.5, 2.0)
-		tam_ekran = c.get_value("ekran", "tam_ekran", false)
+		tam_ekran = c.get_value("ekran", "tam_ekran2", true)
 		kalite = clampi(c.get_value("ekran", "kalite", kalite), 0, 2)
 		hile_acilmis = c.get_value("hile", "acilmis", false)
 		hile_acik = hile_acilmis and c.get_value("hile", "acik", false)
@@ -42,7 +42,7 @@ func _ready() -> void:
 func kaydet() -> void:
 	var c := ConfigFile.new()
 	c.set_value("oyun", "fare", fare)
-	c.set_value("ekran", "tam_ekran", tam_ekran)
+	c.set_value("ekran", "tam_ekran2", tam_ekran)
 	c.set_value("ekran", "kalite", kalite)
 	c.set_value("hile", "acilmis", hile_acilmis)
 	c.set_value("hile", "acik", hile_acik)
